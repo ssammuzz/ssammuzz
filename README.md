@@ -3,7 +3,7 @@
 Systems Engineering student in Santa Cruz de la Sierra, Bolivia. I am learning
 backend engineering with Python and TypeScript.
 
-Before that I ran cash-on-delivery online stores in Peru, Colombia and Mexico,
+Before that I ran cash-on-delivery online stores in Colombia,
 connecting Shopify, Dropi and Google Sheets. Many of the problems I like to
 solve come from there: duplicate orders, wrong amounts, products without stock.
 
