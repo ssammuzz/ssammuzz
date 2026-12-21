@@ -18,9 +18,8 @@ works today.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| Dental clinic system (private) | Patients, appointments, treatment plans, invoices and partial payments | Django, SQLite |
+| Dental clinic system (private) | Made for a one-dentist practice: patients, appointments, treatment plans, invoices and partial payments | Django, SQLite |
 | Online store API (private) | Products, orders, payments and shipments | NestJS, Prisma, PostgreSQL |
-| [LandingDentist](https://github.com/ssammuzz/LandingDentist) | Website for a dental practice, with WhatsApp booking links | Angular, TypeScript |
 | [AstroLuz](https://github.com/ssammuzz/AstroLuz) | One-product store: custom sections on top of Shopify's Trade theme | Liquid, CSS |
 
 I also wrote a 2D game in Python with Pygame and SQLite for a university
