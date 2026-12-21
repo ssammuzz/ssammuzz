@@ -9,9 +9,10 @@ solve come from there: duplicate orders, wrong amounts, products without stock.
 
 ## Working on now
 
-**[cod-exception-lab](https://github.com/ssammuzz/cod-exception-lab)**: decides
-which cash-on-delivery orders need a person to review them. Python and pytest,
-with synthetic data. It has just started, and its README says what works today.
+**[cod-exception-lab](https://github.com/ssammuzz/cod-exception-lab)**: a
+service to find the cash-on-delivery orders that a person should review. Python
+and pytest, with synthetic data. It has just started, and its README says what
+works today.
 
 ## Other projects
 
