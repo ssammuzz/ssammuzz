@@ -18,7 +18,7 @@ data.
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| Dental clinic system (private) | Made for a one-dentist practice: patients, appointments, treatment plans, invoices and partial payments | Django, SQLite |
+| [Dental practice management](https://github.com/ssammuzz/dental-practice-management) | Patients, appointments, treatment plans, invoices and partial payments | Django, SQLite |
 | Online store API (private) | Products, orders, payments and shipments | NestJS, Prisma, PostgreSQL |
 | [AstroLuz](https://github.com/ssammuzz/AstroLuz) | One-product store: custom sections on top of Shopify's Trade theme | Liquid, CSS |
 
