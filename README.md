@@ -10,10 +10,10 @@ amounts, products without stock.
 ## Projects
 
 **[agent-dispatcher](https://github.com/ssammuzz/agent-dispatcher)** ·
-Python<br>
-You write tasks in an Obsidian note, and it hands them to command-line AI agents.
-A task is done when your tests pass, not when the agent says so. Next step:
-measuring if a team of agents works better than a single one.
+Python, SQLite, Git<br>
+You write tasks in an Obsidian note, and it hands them to Claude Code, Codex,
+OpenCode or a local model. A task is done when your tests pass, not when the agent
+says so. Next step: measuring if a team of agents works better than a single one.
 
 **[cod-exception-lab](https://github.com/ssammuzz/cod-exception-lab)** ·
 Python, FastAPI, PostgreSQL<br>
