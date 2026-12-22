@@ -22,8 +22,14 @@ has the 1,200 runs, the mistakes and the limits. Claude wrote the code and the t
 
 **[cod-exception-lab](https://github.com/ssammuzz/cod-exception-lab)** ·
 Python, FastAPI, PostgreSQL<br>
-Finds the cash-on-delivery orders that a person should review. It gives the same
-result when updates arrive twice, late or at the same time.
+Finds the cash-on-delivery orders that a person should review before they ship.
+
+I used it to ask if a language model is worth adding to simple rules. In 168 synthetic
+orders, the rules found 52% of the problems, and 97% with the larger model. Even so,
+they went over a limit written before the test, so the recommendation is to keep the
+original rules. [The report](https://github.com/ssammuzz/cod-exception-lab/blob/main/docs/evaluation.md)
+has the costs, the mistakes and a dashboard. Claude wrote the code, the orders and the
+text.
 
 **[dental-practice-management](https://github.com/ssammuzz/dental-practice-management)** ·
 Django, SQLite<br>
