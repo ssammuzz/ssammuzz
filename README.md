@@ -25,9 +25,9 @@ Python, FastAPI, PostgreSQL<br>
 Finds the cash-on-delivery orders that a person should review before they ship.
 
 I used it to ask if a language model is worth adding to simple rules. In 168 synthetic
-orders, the rules found 52% of the problems, and 97% with the larger model. Even so,
-they went over a limit written before the test, so the recommendation is to keep the
-original rules. [The report](https://github.com/ssammuzz/cod-exception-lab/blob/main/docs/evaluation.md)
+orders, rules that read the messages found 52% of the problems, and 97% with the help of
+a model. Even so, that mix went over a limit written before the test, so the advice
+is to keep the simplest rules. [The report](https://github.com/ssammuzz/cod-exception-lab/blob/main/docs/evaluation.md)
 has the costs, the mistakes and a dashboard. Claude wrote the code, the orders and the
 text.
 
